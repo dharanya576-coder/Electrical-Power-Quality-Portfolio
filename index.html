@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07111f">
+    <title>Electrical Power Quality Analysis | Project Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="#home" class="logo"><i class="fas fa-bolt"></i> POWER<span>QUALITY</span></a>
+    <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#overview">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#analysis">Analysis</a>
+        <a href="#technology">Technology</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+    </button>
+</nav>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-grid"></div>
+    <div class="hero-content reveal">
+        <div class="eyebrow"><span class="pulse"></span> ELECTRICAL ENGINEERING PROJECT</div>
+        <h1>Electrical Power<br><span>Quality Analysis</span><br>System</h1>
+        <p class="hero-description">
+            A Python-based software system for monitoring electrical parameters,
+            detecting power quality disturbances and visualizing electrical signals.
+        </p>
+        <div class="hero-buttons">
+            <a href="#overview" class="btn-primary">Explore Project <i class="fas fa-arrow-right"></i></a>
+            <a href="#analysis" class="btn-outline">View Analysis</a>
+        </div>
+        <div class="hero-meta">
+            <span><i class="fas fa-bolt"></i> Single-Phase System</span>
+            <span><i class="fas fa-code"></i> Python & Streamlit</span>
+        </div>
+    </div>
+    <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="energy-icon"><i class="fas fa-wave-square"></i></div>
+        <div class="floating-card card-voltage">
+            <small>RMS VOLTAGE</small><strong>230 <small>V</small></strong>
+        </div>
+        <div class="floating-card card-frequency">
+            <small>FREQUENCY</small><strong>50 <small>Hz</small></strong>
+        </div>
+        <div class="signal-line">
+            <svg viewBox="0 0 500 100" preserveAspectRatio="none">
+                <path d="M0 50 Q25 0 50 50 T100 50 T150 50 T200 50 T250 50 T300 50 T350 50 T400 50 T450 50 T500 50"/>
+            </svg>
+        </div>
+    </div>
+    <a href="#overview" class="scroll-down"><i class="fas fa-chevron-down"></i> SCROLL TO EXPLORE</a>
+</section>
+
+<section class="section overview" id="overview">
+    <div class="section-heading reveal">
+        <span class="section-label">01 / PROJECT OVERVIEW</span>
+        <h2>Understanding <span>the Project</span></h2>
+        <p>A software-based approach to electrical power quality monitoring and analysis.</p>
+    </div>
+    <div class="overview-layout">
+        <div class="overview-text reveal">
+            <h3>About the Project</h3>
+            <p>
+                The Electrical Power Quality Analysis System is developed using
+                Python and Streamlit to analyze single-phase electrical data.
+                It monitors important electrical parameters and identifies
+                common power quality disturbances.
+            </p>
+            <p>
+                The application supports CSV data upload and simulated signal
+                analysis. It provides waveform visualization, FFT analysis,
+                Total Harmonic Distortion (THD) analysis and downloadable reports.
+            </p>
+            <div class="overview-tags">
+                <span>Power Monitoring</span><span>Signal Analysis</span>
+                <span>Disturbance Detection</span>
+            </div>
+        </div>
+        <div class="overview-stats reveal">
+            <div class="stat-box"><i class="fas fa-wave-square"></i><strong>05</strong><span>Disturbances</span></div>
+            <div class="stat-box"><i class="fas fa-chart-line"></i><strong>FFT</strong><span>Signal Analysis</span></div>
+            <div class="stat-box"><i class="fas fa-file-csv"></i><strong>CSV</strong><span>Data Input</span></div>
+            <div class="stat-box"><i class="fas fa-file-alt"></i><strong>Report</strong><span>Analysis Output</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="section disturbances" id="features">
+    <div class="section-heading reveal">
+        <span class="section-label">02 / SYSTEM FEATURES</span>
+        <h2>Power Quality <span>Disturbances</span></h2>
+        <p>The system focuses on identifying five important electrical disturbances.</p>
+    </div>
+    <div class="feature-grid">
+        <article class="feature-card reveal">
+            <div class="feature-icon"><i class="fas fa-arrow-down"></i></div>
+            <span class="feature-number">01</span>
+            <h3>Voltage Sag</h3>
+            <p>Identifies a temporary reduction in the RMS voltage level.</p>
+        </article>
+        <article class="feature-card reveal">
+            <div class="feature-icon"><i class="fas fa-arrow-up"></i></div>
+            <span class="feature-number">02</span>
+            <h3>Voltage Swell</h3>
+            <p>Identifies a temporary increase in the RMS voltage level.</p>
+        </article>
+        <article class="feature-card reveal">
+            <div class="feature-icon"><i class="fas fa-power-off"></i></div>
+            <span class="feature-number">03</span>
+            <h3>Voltage Interruption</h3>
+            <p>Detects a significant loss or interruption of supply voltage.</p>
+        </article>
+        <article class="feature-card reveal">
+            <div class="feature-icon"><i class="fas fa-chart-area"></i></div>
+            <span class="feature-number">04</span>
+            <h3>Harmonic Distortion</h3>
+            <p>Evaluates waveform distortion through harmonic and THD analysis.</p>
+        </article>
+        <article class="feature-card reveal">
+            <div class="feature-icon"><i class="fas fa-wave-square"></i></div>
+            <span class="feature-number">05</span>
+            <h3>Frequency Variation</h3>
+            <p>Checks changes in electrical supply frequency.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section analysis-section" id="analysis">
+    <div class="section-heading reveal">
+        <span class="section-label">03 / ANALYSIS MODULES</span>
+        <h2>Electrical Signal <span>Analysis</span></h2>
+        <p>Visualization and analysis tools provided by the application.</p>
+    </div>
+    <div class="analysis-grid">
+        <div class="analysis-card reveal">
+            <i class="fas fa-chart-line"></i>
+            <h3>Waveform Visualization</h3>
+            <p>Displays voltage and current signal waveforms.</p>
+        </div>
+        <div class="analysis-card reveal">
+            <i class="fas fa-chart-bar"></i>
+            <h3>FFT Analysis</h3>
+            <p>Examines the frequency components of electrical signals.</p>
+        </div>
+        <div class="analysis-card reveal">
+            <i class="fas fa-percent"></i>
+            <h3>THD Analysis</h3>
+            <p>Evaluates harmonic distortion in the analyzed signal.</p>
+        </div>
+        <div class="analysis-card reveal">
+            <i class="fas fa-file-csv"></i>
+            <h3>CSV Data Analysis</h3>
+            <p>Accepts electrical data through CSV file upload.</p>
+        </div>
+        <div class="analysis-card reveal">
+            <i class="fas fa-file-download"></i>
+            <h3>Report Generation</h3>
+            <p>Provides an analysis report based on the application results.</p>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="section dashboard-section" id="dashboard">
+
+    <div class="section-heading reveal">
+        <span class="section-label">04 / APPLICATION PREVIEW</span>
+        <h2>Project <span>Dashboard</span></h2>
+        <p>Explore the different modules of the Electrical Power Quality Analysis System.</p>
+    </div>
+
+    <!-- Main Dashboard -->
+    <div class="dashboard-main reveal">
+        <img src="images/01_dashboard_overview.png"
+             alt="Main Electrical Power Quality Dashboard">
+        <h3>Electrical Power Quality Analysis System</h3>
+        <p>Main application dashboard and electrical parameter monitoring.</p>
+    </div>
+
+    <!-- Dashboard Gallery -->
+    <div class="dashboard-gallery">
+
+        <div class="gallery-card reveal">
+            <img src="images/02_voltage_current_waveforms.png"
+                 alt="Voltage and Current Waveforms">
+            <h3>Voltage & Current Waveforms</h3>
+            <p>Visualization of single-phase electrical waveforms.</p>
+        </div>
+
+        <div class="gallery-card reveal">
+            <img src="images/03_fft_and_thd_analysis.png"
+                 alt="FFT and THD Analysis">
+            <h3>FFT & THD Analysis</h3>
+            <p>Frequency spectrum and harmonic distortion analysis.</p>
+        </div>
+
+        <div class="gallery-card reveal">
+            <img src="images/04_simulation_analysis.png"
+                 alt="Electrical Signal Simulation">
+            <h3>Electrical Signal Simulation</h3>
+            <p>Simulation of electrical signals and disturbances.</p>
+        </div>
+
+        <div class="gallery-card reveal">
+            <img src="images/05_csv_upload_and_analysis.png"
+                 alt="CSV Upload and Analysis">
+            <h3>CSV Data Analysis</h3>
+            <p>Upload and analyze electrical measurement data.</p>
+        </div>
+
+        <div class="gallery-card reveal">
+            <img src="images/06_power_quality_report.png"
+                 alt="Power Quality Report">
+            <h3>Power Quality Report</h3>
+            <p>Electrical power calculations and downloadable report.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="section technology-section" id="technology">
+    <div class="section-heading reveal">
+        <span class="section-label">05 / DEVELOPMENT TOOLS</span>
+        <h2>Technology <span>Stack</span></h2>
+        <p>Tools and libraries used to develop the application.</p>
+    </div>
+    <div class="tech-grid reveal">
+        <div class="tech-item"><i class="fab fa-python"></i><span>Python</span></div>
+        <div class="tech-item"><i class="fas fa-chart-pie"></i><span>Streamlit</span></div>
+        <div class="tech-item"><i class="fas fa-calculator"></i><span>NumPy</span></div>
+        <div class="tech-item"><i class="fas fa-table"></i><span>Pandas</span></div>
+        <div class="tech-item"><i class="fas fa-chart-area"></i><span>Matplotlib</span></div>
+    </div>
+</section>
+
+<section class="demo-section">
+    <div class="demo-content reveal">
+        <span class="section-label">06 / PROJECT PRESENTATION</span>
+        <h2>Project <span>Demonstration</span></h2>
+        <p>Watch the project demonstration to understand the application workflow and its features.</p>
+        <a href="#" class="btn-primary" id="demoLink" target="_blank" rel="noopener">
+            <i class="fas fa-play"></i> Watch Project Demo
+        </a>
+        <small>Replace the demo link with your Google Drive video link.</small>
+    </div>
+</section>
+</main>
+
+<footer>
+    <a href="#home" class="logo"><i class="fas fa-bolt"></i> POWER<span>QUALITY</span></a>
+    <p>Software-Based Electrical Power Quality Analysis and Visualization System</p>
+    <div class="footer-line"></div>
+    <small>Electrical Engineering Project Portfolio · 2026</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
